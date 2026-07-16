@@ -1,0 +1,25 @@
+[project]
+name = "google-workspace-audit-exporter"
+version = "0.1.0"
+description = "Local web interface for evidence-safe Google Workspace audit exports"
+requires-python = ">=3.11"
+dependencies = [
+  "email-validator>=2.3.0",
+  "fastapi>=0.116,<1",
+  "google-api-python-client>=2.177,<3",
+  "google-auth-httplib2>=0.2,<1",
+  "google-auth-oauthlib>=1.2,<2",
+  "pydantic>=2.11,<3",
+  "uvicorn[standard]>=0.35,<1",
+]
+
+[dependency-groups]
+dev = [
+  "httpx>=0.28,<1",
+  "pre-commit>=4.2,<5",
+  "pytest>=8.4,<9",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

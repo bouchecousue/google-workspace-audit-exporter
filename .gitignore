@@ -1,0 +1,30 @@
+# Credentials - NEVER commit these
+credentials*.json
+token*.json
+client_secret*.json
+.env
+.env.*
+!.env.example
+
+# Output data
+output/
+**/drive_logs_*.csv
+**/drive_logs_*.json
+**/intermediate_page*.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Test and build caches
+.pytest_cache/
+.ruff_cache/
+.playwright-cli/
+
+# OS
+.DS_Store
